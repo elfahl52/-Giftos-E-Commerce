@@ -121,8 +121,8 @@ This is a complete e-commerce platform that provides a seamless shopping experie
    DB_CONNECTION=mysql
    DB_HOST=127.0.0.1
    DB_PORT=3306
-   DB_DATABASE=ecommerce
-   DB_USERNAME=root
+   DB_DATABASE= 
+   DB_USERNAME=
    DB_PASSWORD=
    ```
 
